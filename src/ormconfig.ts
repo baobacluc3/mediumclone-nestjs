@@ -5,10 +5,11 @@ const ormconfig: TypeOrmModuleOptions = {
   host: 'localhost',
   port: 5432,
   username: 'mediumclone',
-  password: '123456',
+  password: '123',
   database: 'mediumclone',
   entities: [__dirname + '/**/*.entity{.ts,.js}'],
-  synchronize: true,
+  synchronize: false,
+  migrations: [__dirname + '/migrations/**/*{.ts,.js}']
 };
 
 export default ormconfig;
